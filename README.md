@@ -16,7 +16,7 @@ is identical, byte for byte, to the builds that others published.
 <a href="https://codechad101.github.io/greenpulse/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/greenpulse-dark.png"><img src="cards/greenpulse-light.png" align="right" width="400" alt="A map of a park with five trees. One pin is red, one is brown and three are green"></picture></a>
 
 A map and watering log for the trees you plant. There is no server behind it. Each tree gets a QR code whose link holds
-the whole record, so any phone can open it.
+the tree's own data, so another phone can open it without an account.
 
 **[Open the app](https://codechad101.github.io/greenpulse/)**
 
