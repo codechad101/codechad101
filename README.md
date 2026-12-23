@@ -31,5 +31,6 @@ its twin in Keras. Given the same starting weights, the two still agree to 15 de
 
 <br clear="both">
 
-Also here: [solutions to NeetCode problems](https://github.com/codechad101/neetcode-submissions) in Java, Python,
-TypeScript and C++.
+### [NeetCode solutions](https://github.com/codechad101/neetcode-submissions)
+
+My answers to algorithm problems in Java, Python, TypeScript and C++, synced from neetcode.io.
