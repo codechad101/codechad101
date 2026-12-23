@@ -31,6 +31,15 @@ its twin in Keras. Given the same starting weights, the two still agree to 15 de
 
 <br clear="both">
 
+### [100 kinds of tiny photos](https://github.com/codechad101/cifar100-cnn)
+
+<a href="https://github.com/codechad101/cifar100-cnn"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/cifar-dark.png"><img src="cards/cifar-light.png" align="right" width="400" alt="Bar chart of the six pairs of classes that are mixed up most. Maple tree and oak tree lead with 37 of 200 photos, then bus and streetcar with 30"></picture></a>
+
+A convolutional network for CIFAR-100, trained from scratch in 40 minutes on a free GitHub machine without a GPU. Its
+first guess is right for 63.4% of the test photos, and the right class is among its first five for 88.5%.
+
+<br clear="both">
+
 ### [NeetCode solutions](https://github.com/codechad101/neetcode-submissions)
 
 My answers to algorithm problems in Java, Python, TypeScript and C++, synced from neetcode.io.
